@@ -5,7 +5,7 @@
  * Set <html data-base="../"> on nested pages so locale fetch resolves.
  */
 const LOCALES = ["en", "ru", "es", "fr", "zh"];
-const LOCALE_VERSION = "20261118-portal-audit";
+const LOCALE_VERSION = "20261221-en-default";
 const STORAGE_KEY = "aimarket-portal-lang";
 const cache = Object.create(null);
 const listeners = new Set();
@@ -59,11 +59,6 @@ function detectLang() {
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored && LOCALES.includes(stored)) return stored;
   } catch (_) {}
-  const nav = (navigator.language || "en").toLowerCase();
-  if (nav.startsWith("ru")) return "ru";
-  if (nav.startsWith("es")) return "es";
-  if (nav.startsWith("fr")) return "fr";
-  if (nav.startsWith("zh")) return "zh";
   return "en";
 }
 

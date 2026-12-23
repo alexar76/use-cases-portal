@@ -1,9 +1,9 @@
 /**
  * Render direction boards + idea cards from data/boards.json
  */
-import { mountAll } from "./preview3d.js?v=20261118-portal-audit";
+import { mountAll } from "./preview3d.js?v=20261221-en-default";
 
-const DATA_VERSION = "20261118-portal-audit";
+const DATA_VERSION = "20261221-en-default";
 
 const root = document.getElementById("boards-root");
 if (!root) {

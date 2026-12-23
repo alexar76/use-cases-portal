@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGS = ("en", "ru", "es", "fr", "zh")
-RELEASE_VERSION = "20261118-portal-audit"
+RELEASE_VERSION = "20261221-en-default"
 FORBIDDEN = re.compile(
     r"PromoMaterials|/Users/alex|investor-pack|data[\s_-]?room",
     re.IGNORECASE,

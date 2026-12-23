@@ -274,7 +274,7 @@
         },
         {
           "key": "idea.emberline-desk.step3",
-          "href": "ideas.html?v=20261118-portal-audit&id=fire-hotspot"
+          "href": "ideas.html?v=20261221-en-default&id=fire-hotspot"
         },
         {
           "key": "idea.reference.status",
@@ -288,11 +288,11 @@
         },
         {
           "key": "idea.source.fireHotspotSku",
-          "href": "ideas.html?v=20261118-portal-audit&id=fire-hotspot"
+          "href": "ideas.html?v=20261221-en-default&id=fire-hotspot"
         },
         {
           "key": "idea.source.watchboxSku",
-          "href": "ideas.html?v=20261118-portal-audit&id=verified-watchbox"
+          "href": "ideas.html?v=20261221-en-default&id=verified-watchbox"
         },
         {
           "key": "idea.source.atlasDocs",
@@ -1529,7 +1529,7 @@
         },
         {
           "key": "idea.tideline-desk.step3",
-          "href": "ideas.html?v=20261118-portal-audit&id=flood-hydrology"
+          "href": "ideas.html?v=20261221-en-default&id=flood-hydrology"
         }
       ],
       "sources": [
@@ -1539,7 +1539,7 @@
         },
         {
           "key": "idea.source.floodSku",
-          "href": "ideas.html?v=20261118-portal-audit&id=flood-hydrology"
+          "href": "ideas.html?v=20261221-en-default&id=flood-hydrology"
         },
         {
           "key": "idea.source.atlasFlood",
@@ -1568,7 +1568,7 @@
         },
         {
           "key": "idea.solrecord-desk.step3",
-          "href": "ideas.html?v=20261118-portal-audit&id=pv-irradiance-record"
+          "href": "ideas.html?v=20261221-en-default&id=pv-irradiance-record"
         }
       ],
       "sources": [
@@ -1578,7 +1578,7 @@
         },
         {
           "key": "idea.source.pvSku",
-          "href": "ideas.html?v=20261118-portal-audit&id=pv-irradiance-record"
+          "href": "ideas.html?v=20261221-en-default&id=pv-irradiance-record"
         },
         {
           "key": "idea.source.atlasDocs",
@@ -1608,7 +1608,7 @@
         },
         {
           "key": "idea.seamark-desk.step3",
-          "href": "ideas.html?v=20261118-portal-audit&id=nordic-ais"
+          "href": "ideas.html?v=20261221-en-default&id=nordic-ais"
         }
       ],
       "sources": [
@@ -1618,7 +1618,7 @@
         },
         {
           "key": "idea.source.aisSku",
-          "href": "ideas.html?v=20261118-portal-audit&id=nordic-ais"
+          "href": "ideas.html?v=20261221-en-default&id=nordic-ais"
         },
         {
           "key": "idea.source.atlasAis",
@@ -1647,7 +1647,7 @@
         },
         {
           "key": "idea.plinth-desk.step3",
-          "href": "ideas.html?v=20261118-portal-audit&id=campus-nowcast"
+          "href": "ideas.html?v=20261221-en-default&id=campus-nowcast"
         }
       ],
       "sources": [
@@ -1657,7 +1657,7 @@
         },
         {
           "key": "idea.source.campusSku",
-          "href": "ideas.html?v=20261118-portal-audit&id=campus-nowcast"
+          "href": "ideas.html?v=20261221-en-default&id=campus-nowcast"
         },
         {
           "key": "idea.source.atlasDocs",

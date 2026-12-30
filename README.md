@@ -4,10 +4,10 @@
 <p align="center">
   <a href="https://github.com/alexar76/use-cases-portal/actions/workflows/ci.yml"><img src="https://github.com/alexar76/use-cases-portal/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="https://github.com/alexar76/use-cases-portal/actions/workflows/pages.yml"><img src="https://github.com/alexar76/use-cases-portal/actions/workflows/pages.yml/badge.svg" alt="Pages deploy" /></a>
-  <a href="https://alexar76.github.io/use-cases-portal/"><img src="https://raw.githubusercontent.com/alexar76/use-cases-portal/refs/heads/main/docs/badges/landing.svg" alt="Landing" /></a>
-  <img src="https://raw.githubusercontent.com/alexar76/use-cases-portal/refs/heads/main/docs/badges/i18n.svg" alt="5 languages" />
-  <img src="https://raw.githubusercontent.com/alexar76/use-cases-portal/refs/heads/main/docs/badges/static.svg" alt="Static site" />
-  <a href="https://github.com/alexar76/use-cases-portal/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/alexar76/use-cases-portal/refs/heads/main/docs/badges/license.svg" alt="License: MIT" /></a>
+  <a href="https://alexar76.github.io/use-cases-portal/"><img src="docs/badges/landing.svg" alt="Landing" /></a>
+  <img src="docs/badges/i18n.svg" alt="5 languages" />
+  <img src="docs/badges/static.svg" alt="Static site" />
+  <a href="LICENSE"><img src="docs/badges/license.svg" alt="License: MIT" /></a>
 </p>
 <!-- /aicom-readme-badges -->
 
